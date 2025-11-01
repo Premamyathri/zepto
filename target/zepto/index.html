@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zepto - Fastest Delivery App</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background-color: #1c1c1c;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 60px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    nav h1 {
+      font-size: 28px;
+      color: #ff0066;
+      letter-spacing: 1px;
+      font-weight: 700;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #ff0066;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(to right, #1c1c1c, #2d2d2d);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #ff0066;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #ccc;
+      margin-bottom: 25px;
+    }
+
+    .hero .btn {
+      display: inline-block;
+      background-color: #ff0066;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .hero .btn:hover {
+      background-color: #d40055;
+    }
+
+    /* Features Section */
+    .features {
+      max-width: 1100px;
+      margin: 70px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      padding: 0 20px;
+    }
+
+    .feature-card {
+      background-color: white;
+      border-radius: 12px;
+      text-align: center;
+      padding: 40px 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature-card img {
+      width: 80px;
+      margin-bottom: 20px;
+    }
+
+    .feature-card h3 {
+      color: #ff0066;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .feature-card p {
+      color: #555;
+      font-size: 15px;
+    }
+
+    /* Products Section */
+    .products {
+      max-width: 1100px;
+      margin: 80px auto;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .products h2 {
+      font-size: 30px;
+      margin-bottom: 30px;
+      color: #1c1c1c;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 15px;
+      text-align: left;
+    }
+
+    .product-info h4 {
+      margin-bottom: 6px;
+      color: #1c1c1c;
+    }
+
+    .product-info p {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      color: #ff0066;
+      font-weight: 600;
+      font-size: 17px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background-color: #1c1c1c;
+      color: #aaa;
+      margin-top: 70px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Zepto</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">Offers</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Groceries Delivered in Minutes</h2>
+    <p>Order fresh groceries, snacks, and essentials — delivered faster than ever!</p>
+    <a href="#" class="btn">Start Shopping</a>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="feature-card">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.hjPc0kjJZ9l16rJW92pIdwHaD4?pid=Api&P=0&h=180" alt="Fast Delivery">
+      <h3>Ultra-Fast Delivery</h3>
+      <p>Get your order delivered to your doorstep in under 10 minutes!</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.IPjoUUgvgKJWwoFi1r5TBAHaHa?pid=Api&P=0&h=180" alt="Fresh Items">
+      <h3>Fresh & Reliable</h3>
+      <p>We deliver only fresh, high-quality groceries every single time.</p>
+    </div>
+
+    <div class="feature-card">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.wSK6AOt5GIYZuG2Q4GaLWAHaEK?pid=Api&P=0&h=180" alt="Secure Payments">
+      <h3>Easy Payments</h3>
+      <p>Pay securely with UPI, cards, or cash on delivery — your choice!</p>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+    <h2>Popular Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.ARPB6Gz61AOcstcRiXFO8AHaE6?pid=Api&P=0&h=180" alt="Fresh Oranges">
+        <div class="product-info">
+          <h4>Fresh Oranges</h4>
+          <p>Juicy & Vitamin-rich</p>
+          <div class="price">$4.99 / kg</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.votnhk7MV0ezWZ4FdXToIgHaE8?pid=Api&P=0&h=180" alt="Tomatoes">
+        <div class="product-info">
+          <h4>Organic Tomatoes</h4>
+          <p>Farm Fresh Quality</p>
+          <div class="price">$3.50 / kg</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.CVUA_OOnOqbIRjkb_AAUoQHaE8?pid=Api&P=0&h=180" alt="Milk Bottle">
+        <div class="product-info">
+          <h4>Pure Cow Milk</h4>
+          <p>1 Liter • Freshly Packed</p>
+          <div class="price">$1.99</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Zepto WebApp. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
+

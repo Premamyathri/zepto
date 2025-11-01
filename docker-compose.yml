@@ -1,0 +1,12 @@
+version: "3.3"
+
+services:
+  web:
+    container_name: mytomcat
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: my-tomcat-app:latest
+    ports:
+      - "8080:8080"
+    restart: always
