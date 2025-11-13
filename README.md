@@ -15,7 +15,7 @@ The project includes a clean static **HTML front page** to showcase a car shoppi
 
 ---
 
-## 📂 Project Structure
+## 📂 Project Structure  
 
 zepto/
 │
